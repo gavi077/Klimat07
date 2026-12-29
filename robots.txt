@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://gavi077.github.io/Klimat07/sitemap.xml
+Sitemap: https://xn--07-6kc5ajgi3c.xn--p1ai/sitemap.xml
